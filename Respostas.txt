@@ -1,0 +1,5 @@
+git status : minha branch
+principal e o status do meus 
+comits
+
+8f88e6f (HEAD -> master) feat: cria arquivo README inicialEvidencia
