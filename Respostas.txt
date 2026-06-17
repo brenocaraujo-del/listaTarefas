@@ -6,4 +6,10 @@ comits
 
 O que o comando git diff mostra?
 R: Mostra oque eu estou fazendo, no meu diretorio
- 
+
+Qual a diferença entre os dois comandos?
+R: o "git log" mostra o autor e a hora do commitis e o "git log --oneline" mostra somente oque eu escrevi no commiti 
+
+O que esse comando apresenta?
+R: Esse comando mostra quem fez, quando fez e oque foi alterado 
+

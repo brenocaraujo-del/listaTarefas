@@ -1,0 +1,7 @@
+Liste pelo menos 5 aprendizados sobre Git obtidos durante a atividade.
+
+1. Aprendi sobre alguns comandos basicos 
+2. Aprendi a aplicar alguns gits 
+3. Aprendi oque segnifica alguns gits especificos
+4. Aprendi um pouco como mexer no VS code
+5. Aprendi um pouco como mexer no prompt de comando 
